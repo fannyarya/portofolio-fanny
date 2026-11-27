@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fanny Arya Yusuf — Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigasi Atas (Tanpa Logo Inisial) -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="nav_home">Beranda</a>
+        <a href="#about" data-i18n="nav_about">Tentang Saya</a>
+        <a href="#projects" data-i18n="nav_projects">Projek</a>
+        <a href="#skills" data-i18n="nav_skills">Keahlian</a>
+        <a href="#certificates" data-i18n="nav_certificates">Sertifikat</a>
+        <a href="#contact" data-i18n="nav_contact">Kontak</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Pilih Bahasa">
+        <button type="button" class="lang-btn active" data-lang="id">ID</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian Atas: Foto Profil di Kiri & Selamat Datang di Sebelahnya -->
+    <section id="home" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-photo-wrapper">
+          <img
+            src="pp.jpeg"
+            alt="Foto Profil Fanny Arya Yusuf"
+            class="hero-photo"
+            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22 viewBox=%220 0 300 300%22><rect width=%22300%22 height=%22300%22 fill=%22%23112240%22/><circle cx=%22150%22 cy=%22115%22 r=%2252%22 fill=%22%2338bdf8%22 opacity=%220.4%22/><path d=%22M65 265c0-47 38-85 85-85s85 38 85 85%22 fill=%22%2338bdf8%22 opacity=%220.4%22/><text x=%22150%22 y=%22285%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%2394a3b8%22 text-anchor=%22middle%22>pp.jpeg</text></svg>'"
+          />
+        </div>
+
+        <div class="hero-content">
+          <p class="welcome-badge" data-i18n="hero_welcome">Selamat Datang</p>
+          <h1 class="hero-name">FANNY ARYA YUSUF</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Pelajar SMKN 1 Blitar — Teknik Jaringan Komputer dan Telekomunikasi (TJKT)
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_cta_project">Lihat Projek</a>
+            <a href="#contact" class="btn btn-outline" data-i18n="hero_cta_contact">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="about_title">Tentang Saya</h2>
+        <div class="card about-card">
+          <p data-i18n="about_p1">
+            Halo! Saya <strong>Fanny Arya Yusuf</strong>, seorang pelajar di <strong>SMKN 1 Blitar</strong> jurusan <strong>TJKT (Teknik Jaringan Komputer dan Telekomunikasi)</strong>.
+          </p>
+          <p data-i18n="about_p2">
+            Saya memiliki ketertarikan besar pada bidang infrastruktur jaringan komputer, administrasi server, serta pengembangan perangkat lunak dan aplikasi berbasis web untuk membantu kebutuhan operasional sehari-hari.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projek -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects_title">Projek Saya</h2>
+        <div class="project-grid">
+          <article class="card project-card">
+            <div class="image-frame zoomable" data-src="kasir.jpeg" data-caption="Aplikasi Kasir">
+              <img
+                src="kasir.jpeg"
+                alt="Tampilan Projek Aplikasi Kasir"
+                class="project-img"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22450%22 viewBox=%220 0 800 450%22><rect width=%22800%22 height=%22450%22 fill=%22%23162b4d%22/><text x=%22400%22 y=%22225%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%2338bdf8%22 text-anchor=%22middle%22>kasir.jpeg</text></svg>'"
+              />
+              <span class="zoom-hint" data-i18n="zoom_hint">Klik untuk memperbesar</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="project_kasir_title">Aplikasi Kasir (Point of Sale)</h3>
+              <p data-i18n="project_kasir_desc">
+                Sistem pencatatan transaksi penjualan, pengelolaan daftar barang, perhitungan otomatis total belanja, serta laporan rekap transaksi harian yang praktis dan mudah digunakan.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Aplikasi Kasir</span>
+                <span class="tag">Manajemen Stok</span>
+                <span class="tag">Transaksi</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian (Tanpa Persentase) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="skills_title">Keahlian</h2>
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3 data-i18n="skill_1_title">Jaringan Komputer & MikroTik</h3>
+            <p data-i18n="skill_1_desc">Konfigurasi router, manajemen bandwidth, VLAN, DHCP, dan routing dasar.</p>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-icon">🔌</div>
+            <h3 data-i18n="skill_2_title">Instalasi LAN & Fiber Optik</h3>
+            <p data-i18n="skill_2_desc">Crimping kabel UTP, penyambungan kabel fiber optik, serta pengujian koneksi jaringan.</p>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-icon">🖥️</div>
+            <h3 data-i18n="skill_3_title">Administrasi Server</h3>
+            <p data-i18n="skill_3_desc">Instalasi dan pengelolaan layanan dasar server berbasis Linux maupun Windows.</p>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-icon">🛠️</div>
+            <h3 data-i18n="skill_4_title">Perakitan & Troubleshooting PC</h3>
+            <p data-i18n="skill_4_desc">Perakitan perangkat keras komputer, instalasi sistem operasi, dan perbaikan masalah teknis.</p>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-icon">💻</div>
+            <h3 data-i18n="skill_5_title">Pengembangan Web & Aplikasi</h3>
+            <p data-i18n="skill_5_desc">Pembuatan antarmuka web menggunakan HTML, CSS, JavaScript, serta aplikasi kasir sederhana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sertifikat -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="cert_title">Sertifikat</h2>
+        <div class="cert-wrapper">
+          <article class="card cert-card">
+            <div class="image-frame zoomable" data-src="sertif.jpeg" data-caption="Sertifikat Fanny Arya Yusuf">
+              <img
+                src="sertif.jpeg"
+                alt="Sertifikat Fanny Arya Yusuf"
+                class="cert-img"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22550%22 viewBox=%220 0 800 550%22><rect width=%22800%22 height=%22550%22 fill=%22%23162b4d%22/><text x=%22400%22 y=%22275%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%2338bdf8%22 text-anchor=%22middle%22>sertif.jpeg</text></svg>'"
+              />
+              <span class="zoom-hint" data-i18n="zoom_hint">Klik untuk memperbesar</span>
+            </div>
+            <div class="cert-body">
+              <h3 data-i18n="cert_item_title">Sertifikat Kompetensi / Pelatihan</h3>
+              <p data-i18n="cert_item_desc">
+                Dokumentasi pencapaian dan pelatihan kompetensi bidang Teknik Jaringan Komputer dan Telekomunikasi.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact_title">Kontak</h2>
+        <p class="contact-intro" data-i18n="contact_intro">
+          Tertarik berdiskusi atau bekerja sama? Silakan hubungi saya melalui Email atau Instagram di bawah ini.
+        </p>
+
+        <div class="contact-grid">
+          <!-- Ganti alamat email di bawah sesuai email asli Anda -->
+          <div class="card contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <a href="mailto:aryayusuf556@gmail.com" id="emailText" class="contact-value">
+                aryayusuf556@gmail.com
+              </a>
+            </div>
+            <button type="button" class="btn-copy" id="copyEmailBtn" data-i18n="copy_btn">Salin</button>
+          </div>
+
+          <!-- Ganti username Instagram di bawah sesuai akun asli Anda -->
+          <a href="https://www.instagram.com/aryysff?avpt=MXNuNXkyNzlrYXkzag==" target="_blank" rel="noopener noreferrer" class="card contact-card contact-link">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@aryysff</span>
+            </div>
+            <span class="arrow-icon">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> <strong>FANNY ARYA YUSUF</strong> — SMKN 1 Blitar (TJKT)</p>
+    </div>
+  </footer>
+
+  <!-- Modal Perbesar Gambar (Projek & Sertifikat) -->
+  <div class="modal" id="imageModal" aria-hidden="true">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="Pratinjau Gambar" />
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <!-- Notifikasi Toast -->
+  <div class="toast" id="toast" data-i18n="toast_copied">Alamat email berhasil disalin!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
